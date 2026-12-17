@@ -18,7 +18,7 @@ RUN curl -sL https://cafiles.cern.ch/cafiles/certificates/CERN%20Root%20Certific
 # Install system dependencies
 RUN pip config set global.cert "${REQUESTS_CA_BUNDLE}"
 RUN curl -s -L http://cern.ch/linux/docs/krb5.conf -o /etc/krb5.conf
-RUN curl -fsSL https://packages.redis.io/gpg | gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg
+RUN curl -fsSL https://packages.redis.io/keys/deb | gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg
 
 RUN apt-get update && apt-get install --no-install-recommends -y \
     gcc libffi-dev locales libxslt-dev libxml2-dev libssl-dev build-essential python3-dev libldap2-dev libsasl2-dev ldap-utils krb5-user git redis \

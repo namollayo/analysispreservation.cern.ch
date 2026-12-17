@@ -49,6 +49,7 @@ install_requires = [
     'flask-wtf==0.15.1',
     'flask-login==0.4.1',
     'flask-mail<0.10.0',
+    'passlib==1.7.4',
 
     # CAP specific libraries
     'jsonref>=1.1.0',
@@ -59,7 +60,7 @@ install_requires = [
     'python-cern-sso-krb==1.3.3',
     'gssapi>=1.7.3',
     'Authlib==0.15.1',
-    'sentry-sdk==1.9.0',
+    'sentry-sdk>=2.21,<2.22',
     # 'uWSGI==2.0.21',
     # 'uwsgi-tools==1.1.1',
     # 'uwsgitop==0.10',
@@ -90,7 +91,6 @@ install_requires = [
     'invenio-rest==1.1.2',
     'invenio-theme==1.1.4',
     'invenio-celery@git+https://github.com/cernanalysispreservation/invenio-celery.git@mock/v1.1.1#egg=invenio-celery',
-    'invenio-logging[sentry,sentry-sdk] @ git+https://github.com/inveniosoftware/invenio-logging@94bc56117593eae62ba975d576e8c7b991311c0d',
 
     # Invenio Auth Deps
     'invenio-access==1.3.0',
@@ -121,7 +121,7 @@ install_requires = [
     'invenio-deposit @ git+https://github.com/cernanalysispreservation/invenio-deposit.git@os-3',
     'invenio-accounts-rest==1.0.0a4',
     'invenio-query-parser @ git+https://github.com/cernanalysispreservation/invenio-query-parser.git@os-3',
-    'invenio[auth,base,metadata,postgresql]==3.2.0',
+    'invenio[auth,metadata,postgresql]==3.2.0',
 ]
 
 packages = find_packages()
